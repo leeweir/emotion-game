@@ -1,0 +1,18 @@
+{
+  "name": "呼呼的森林气象屋",
+  "short_name": "呼呼气象屋",
+  "description": "适合7岁小朋友的情绪魔法伙伴与森林树屋",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EAF3EC",
+  "theme_color": "#EAF3EC",
+  "icons": [
+    {
+      "src": "./huhu-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
